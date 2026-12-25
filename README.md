@@ -1,5 +1,5 @@
 ## 你好 👋
-我是学生在大学教师AI
+我是学生在大学学习AI
 
 <!--
 **PolarPelicant/PolarPelicant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
